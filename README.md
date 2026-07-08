@@ -16,23 +16,23 @@ pas de base de données, pas de gestion d'état avancée.
 
 ## Composants Compose utilisés
 
-- **Text** — nom, rôle, description, intitulés de section, informations
-- **Button** — action principale « Contacter »
-- **Icon** — étoile (projets), email, localisation, disponibilité, badge avatar
-- **Image** — avatar placeholder (icône de l'application, rognée en cercle)
-- **Card** — description, chaque projet, zone de contact
-- **OutlinedTextField** (lecture seule) — affichage structuré de l'email
-- **Surface** — pastilles de compétences et badge de disponibilité
+- **Text** : nom, rôle, description, intitulés de section, informations
+- **Button** : action principale « Contacter »
+- **Icon** : étoile (projets), email, localisation, disponibilité, badge avatar
+- **Image** : avatar placeholder (icône de l'application, rognée en cercle)
+- **Card** : description, chaque projet, zone de contact
+- **OutlinedTextField** (lecture seule) : affichage structuré de l'email
+- **Surface** : pastilles de compétences et badge de disponibilité
 
 ## Layouts utilisés
 
-- **Column** — structure verticale des en-têtes et du contenu des cartes
-- **Row** — alignement icône + texte (stack projet, localisation, disponibilité)
-- **Box** — superposition du badge de disponibilité sur l'avatar
-- **Spacer** — espacements internes entre les éléments des cartes
-- **Surface** — zones visuelles cohérentes avec le thème (chips, badge)
-- **LazyColumn** — écran principal (défilement vertical + liste des projets)
-- **LazyRow** — liste horizontale des compétences
+- **Column** : structure verticale des en-têtes et du contenu des cartes
+- **Row** : alignement icône + texte (stack projet, localisation, disponibilité)
+- **Box** : superposition du badge de disponibilité sur l'avatar
+- **Spacer** : espacements internes entre les éléments des cartes
+- **Surface** : zones visuelles cohérentes avec le thème (chips, badge)
+- **LazyColumn** : écran principal (défilement vertical + liste des projets)
+- **LazyRow** : liste horizontale des compétences
 
 ## Liste affichée avec LazyColumn / LazyRow
 
@@ -49,12 +49,12 @@ et la clé stable (`id`) garantit une identité correcte de chaque élément.
 
 Le thème `EcrandetailproduitTheme` centralise l'identité visuelle :
 
-- **colorScheme** — une palette **claire** et une palette **sombre** définies avec des
+- **colorScheme** : une palette **claire** et une palette **sombre** définies avec des
   rôles Material (`primary`, `secondary`, `background`, `surface`, `onSurface`…).
   La bonne palette est choisie automatiquement selon `isSystemInDarkTheme()`.
-- **typography** — `ProductTypography`, une échelle typographique personnalisée
+- **typography** : `ProductTypography`, une échelle typographique personnalisée
   (titres en gras/semi-gras, corps de texte lisible).
-- **shapes** — `ProductShapes`, des arrondis cohérents (`small` → `extraLarge`)
+- **shapes** : `ProductShapes`, des arrondis cohérents (`small` → `extraLarge`)
   réutilisés par les cartes et les pastilles.
 
 Aucune couleur n'est écrite « en dur » dans les composants : ils lisent tout depuis
@@ -62,9 +62,13 @@ Aucune couleur n'est écrite « en dur » dans les composants : ils lisent tout 
 
 ## Captures d'écran
 
-| Thème clair | Thème sombre |
-|-------------|--------------|
-| ![Profil - thème clair](screenshots/profil-light.png) | ![Profil - thème sombre](screenshots/profil-dark.png) |
+### Thème clair
+
+![Profil : theme clair](screenshots/profil-light.png)
+
+### Thème sombre
+
+![Profil : theme sombre](screenshots/profil-dark.png)
 
 Deux previews sont également disponibles dans `MainActivity.kt` :
 `DeveloperProfileLightPreview` et `DeveloperProfileDarkPreview`.

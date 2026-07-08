@@ -65,9 +65,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-// ======================================================================
 // Données locales (profil fictif full-stack)
-// ======================================================================
 
 data class Project(
     val id: Int,
@@ -138,9 +136,7 @@ fun sampleProfile(): DeveloperProfile {
     )
 }
 
-// ======================================================================
 // Composables réutilisables
-// ======================================================================
 
 // Avatar dans un Box : image placeholder + badge « disponible » superposé
 @Composable
@@ -398,9 +394,7 @@ fun ContactButton(
     }
 }
 
-// ======================================================================
 // Écran principal (LazyColumn qui assemble les sections)
-// ======================================================================
 
 @Composable
 fun DeveloperProfileScreen(
@@ -461,9 +455,7 @@ fun DeveloperProfileScreen(
     }
 }
 
-// ======================================================================
 // Previews (rendu clair + rendu sombre)
-// ======================================================================
 
 @Preview(
     showBackground = true,
